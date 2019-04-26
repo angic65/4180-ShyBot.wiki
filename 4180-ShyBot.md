@@ -5,7 +5,7 @@ Class taught by Professor James Hamblen at Georgia Institute of Technology.
 Working on the project are Angad (Angi) Chahal with Wenzheng (Shawn) Sun. We had a few classes together in the past and started working in the same group in the Fall of 2018 for ECE 3882 - Junior Design. Both graduating team members were fond of using the Pi in previous labs and wanted to incorporate a moving aspect to the project. 
 
 ## Project Info:
-Our proposal was the following. We wanted to create a moving robot with facial detection. If a face was detected, the robot will move AWAY from the face. The micro-controller used was a Pi 3 along side with the Pi Cam for the facial detection. The Pi Cam was mounted on 2 servos in order to give it a wide range of motion. The Pi cam can look up, down, left, right, and anywhere in-between due to the 2 servos. Once the robot detects a face, it will spin 180°, and move away from the incident area at an increased rate of speed. Once the robot moves an appropriate distance from the face it will stop, and using the servos it will turn around and see if the face is still in frame. If it is, it will continue to move away from the incident area. If it does not detect the face, the body will spin 180° (now facing frontwards) and continue on its original path. Power was sourced through the Raspberry PI 3.3v and a 5V 2A barrel jack to power the motors. 
+Our proposal was the following. We wanted to create a moving robot with color avoidance. If a color was detected, the robot will move AWAY from the face. The micro-controller used was a Pi 3 along side with the Pi Cam for the color detection. The Pi Cam was mounted on 2 servos in order to give it a wide range of motion. The Pi cam can look up, down, left, right, and anywhere in-between due to the 2 servos. Once the robot detects a certain color, it will spin 180°, and move away from the incident area at an increased rate of speed. Once the robot moves an appropriate distance from the color it will stop, and using the servos it will turn around and see if the color is still in frame. If it is, it will continue to move away from the incident area. If it does not detect the color, it will go back to stage 1. Power was sourced through the Raspberry PI 3.3v and a 5V 2A barrel jack to power the motors. 
 
 All parts used are included below. 
 
@@ -43,7 +43,7 @@ https://www.sparkfun.com/products/13301
 Approximately $135.5
 
 ### Software
-We used python with the pi. RPi.GPIO was used over the newer  Pigpio as we found more libraries to aid us. 
+We used python with the pi. RPi.GPIO was used over the newer Pigpio as we found more libraries to aid us. 
 Python Image Library (PIL) was used in order to detect color properly. The code can be easily manipulated to detect other colors.  
 
-Pins were regular GPIO pins, but we used software to convert them to PWM pins. We had to control 2 dc motors and 2 servos. 
+Pins were regular GPIO pins, but we used software to convert them to PWM pins. We had to control 2 DC motors and 2 servos. 
