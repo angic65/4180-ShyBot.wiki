@@ -1,1 +1,1 @@
-Welcome to the 4180-PiRobot wiki!
+Please see 4180-Shybot Page to the right hand side. 
